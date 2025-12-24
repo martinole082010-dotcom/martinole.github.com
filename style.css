@@ -1,0 +1,317 @@
+/* Stili Generali e Reset */
+body {
+    font-family: 'Playfair Display', serif; /* Font principale Roman style */
+    margin: 0;
+    padding: 0;
+    background-color: #000; /* Sfondo nero */
+    color: #fff; /* Scritte bianche */
+    line-height: 1.6;
+    scroll-behavior: smooth; /* Scorrimento fluido per i link interni */
+}
+
+a {
+    color: #DAA520; /* Gold per i link */
+    text-decoration: none;
+}
+
+a:hover {
+    color: #FFD700; /* Gold più chiaro al passaggio del mouse */
+    text-decoration: underline;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Cinzel', serif; /* Font per i titoli, più audace e "Roman" */
+    color: #DAA520; /* Gold per i titoli */
+    margin-bottom: 0.5em;
+}
+
+h1 { font-size: 3em; }
+h2 { font-size: 2.5em; }
+h3 { font-size: 1.8em; }
+
+/* Header */
+header {
+    background-color: rgba(0, 0, 0, 0.8); /* Nero semitrasparente */
+    color: #fff;
+    padding: 1em 0;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 5%;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+}
+
+header .logo {
+    font-family: 'Cinzel', serif;
+    font-size: 1.8em;
+    font-weight: bold;
+    color: #DAA520; /* Gold per il logo */
+}
+
+header nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+header nav ul li {
+    margin-left: 20px;
+}
+
+header nav ul li a {
+    color: #fff;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+header nav ul li a:hover {
+    color: #DAA520; /* Gold al passaggio del mouse */
+}
+
+/* Hero Section */
+#hero {
+    background-image: url('https://via.placeholder.com/1920x800/000000/DAA520?text=Miss+Saigon+Parrucchiere'); /* Immagine di sfondo placeholder */
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #fff;
+    position: relative;
+}
+
+#hero::before { /* Overlay scuro sull'immagine */
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.6);
+    z-index: 1;
+}
+
+#hero * {
+    position: relative;
+    z-index: 2;
+}
+
+#hero h1 {
+    font-size: 4.5em;
+    margin-bottom: 0.2em;
+    color: #DAA520;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+}
+
+#hero .tagline {
+    font-size: 1.5em;
+    margin-bottom: 1.5em;
+    color: #eee;
+}
+
+.btn {
+    background-color: #DAA520; /* Bottone gold */
+    color: #000;
+    padding: 15px 30px;
+    border-radius: 5px;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #FFD700; /* Gold più chiaro al passaggio */
+    color: #000;
+    text-decoration: none;
+}
+
+/* Sezioni Contenuto */
+.content-section {
+    padding: 80px 5%;
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.content-section:last-child {
+    border-bottom: none;
+}
+
+.content-section h2 {
+    margin-bottom: 1.5em;
+    text-transform: uppercase;
+}
+
+.content-section p {
+    margin-bottom: 1em;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Griglia Servizi */
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.service-item {
+    background-color: #1a1a1a; /* Sfondo scuro per i riquadri */
+    border: 1px solid #DAA520; /* Bordo gold */
+    padding: 30px;
+    border-radius: 8px;
+    text-align: center;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; /* Per allineare il contenuto */
+    min-height: 180px; /* Altezza minima per i riquadri */
+}
+
+.service-item:hover {
+    background-color: #0c0c0c;
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+}
+
+.service-item h3 {
+    color: #DAA520;
+    margin-top: 0;
+    margin-bottom: 10px;
+    font-size: 1.6em;
+}
+
+.service-item p {
+    color: #bbb;
+    font-size: 1.1em;
+    margin-bottom: 0;
+}
+
+/* Dettagli Servizio (nascosti di default) */
+.service-details {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.5s ease-out;
+    text-align: left;
+    margin-top: 15px;
+    padding-top: 15px;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    color: #ddd;
+    font-size: 0.95em;
+}
+
+.service-details p {
+    margin-bottom: 0.5em;
+    color: #ddd; /* Dettagli con testo bianco leggermente più scuro */
+}
+.service-details p:last-child {
+    margin-bottom: 0;
+}
+
+
+/* Contatti */
+#contact .contact-info {
+    margin-top: 40px;
+    margin-bottom: 50px;
+    font-size: 1.1em;
+}
+
+#contact .contact-info p {
+    margin-bottom: 0.8em;
+}
+
+.map-placeholder {
+    background-color: #1a1a1a;
+    border: 1px solid #DAA520;
+    padding: 20px;
+    margin-top: 30px;
+    border-radius: 8px;
+}
+
+.map-placeholder iframe {
+    width: 100%;
+    height: 450px;
+    display: block;
+    margin-top: 15px;
+    border-radius: 5px;
+}
+
+/* Footer */
+footer {
+    background-color: #111;
+    color: #bbb;
+    text-align: center;
+    padding: 2em 0;
+    font-size: 0.9em;
+}
+
+/* Media Queries per la Responsività */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+        padding: 10px 2%;
+    }
+
+    header nav ul {
+        margin-top: 10px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    header nav ul li {
+        margin: 5px 10px;
+    }
+
+    #hero h1 {
+        font-size: 3em;
+    }
+
+    #hero .tagline {
+        font-size: 1.2em;
+    }
+
+    .content-section {
+        padding: 60px 3%;
+    }
+
+    h2 {
+        font-size: 2em;
+    }
+
+    .service-grid {
+        grid-template-columns: 1fr; /* Una colonna sui dispositivi piccoli */
+    }
+}
+
+@media (max-width: 480px) {
+    #hero h1 {
+        font-size: 2.5em;
+    }
+
+    .btn {
+        padding: 12px 25px;
+        font-size: 0.9em;
+    }
+
+    h2 {
+        font-size: 1.8em;
+    }
+
+    .service-item h3 {
+        font-size: 1.4em;
+    }
+}

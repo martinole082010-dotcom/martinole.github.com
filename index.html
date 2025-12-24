@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Miss Saigon - Parrucchiere di Lusso</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    </head>
+<body>
+    <header>
+        <div class="logo">Miss Saigon</div>
+        <nav>
+            <ul>
+                <li><a href="#about">Chi Siamo</a></li>
+                <li><a href="#services">Servizi e Prezzi</a></li>
+                <li><a href="#contact">Contatti</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero">
+            <h1>Miss Saigon</h1>
+            <p class="tagline">L'Arte della Bellezza per i Tuoi Capelli</p>
+            <a href="#services" class="btn">Scopri i Nostri Servizi</a>
+        </section>
+
+        <section id="about" class="content-section">
+            <h2>Chi Siamo</h2>
+            <p>Miss Saigon è più di un semplice salone: è un'oasi di stile ed eleganza, dove la cura dei tuoi capelli diventa un'esperienza di lusso. Con anni di esperienza e una passione incondizionata per la bellezza, il nostro team di esperti parrucchieri è pronto a trasformare i tuoi desideri in realtà.</p>
+            <p>Utilizziamo solo prodotti di altissima qualità e le tecniche più innovative per garantirti risultati impeccabili e duraturi. Entra nel mondo di Miss Saigon e lasciati coccolare dalla nostra professionalità e creatività.</p>
+        </section>
+
+        <section id="services" class="content-section">
+            <h2>I Nostri Servizi Esclusivi</h2>
+            <div class="service-grid">
+                <div class="service-item" onclick="toggleDetails('taglio-donna')">
+                    <h3>Taglio Donna</h3>
+                    <p>€ 30-50</p>
+                    <div id="taglio-donna-details" class="service-details">
+                        <p>Dal taglio classico a quello più moderno e di tendenza. I nostri stilisti valuteranno la forma del tuo viso e il tipo di capello per consigliarti il look perfetto che esalti la tua bellezza naturale.</p>
+                        <p><strong>Costo:</strong> A partire da €30 (include lavaggio e piega base).</p>
+                    </div>
+                </div>
+
+                <div class="service-item" onclick="toggleDetails('colore')">
+                    <h3>Colore & Tonalizzazione</h3>
+                    <p>€ 45-90</p>
+                    <div id="colore-details" class="service-details">
+                        <p>Dalle radici alla colorazione completa, fino alle tonalizzazioni delicate. Usiamo solo tinte di alta qualità che rispettano la struttura del capello e garantiscono un colore brillante e duraturo.</p>
+                        <p><strong>Costo:</strong> A partire da €45 (varia in base alla lunghezza e al tipo di trattamento).</p>
+                    </div>
+                </div>
+
+                <div class="service-item" onclick="toggleDetails('meches')">
+                    <h3>Mèches & Balayage</h3>
+                    <p>€ 70-150</p>
+                    <div id="meches-details" class="service-details">
+                        <p>Illumina i tuoi capelli con le nostre tecniche di mèches, shatush o balayage. Creiamo sfumature naturali o contrasti audaci per un look personalizzato e radioso.</p>
+                        <p><strong>Costo:</strong> A partire da €70 (dipende dalla tecnica e dalla quantità di capelli).</p>
+                    </div>
+                </div>
+
+                <div class="service-item" onclick="toggleDetails('piega')">
+                    <h3>Piega & Acconciature</h3>
+                    <p>€ 25-60</p>
+                    <div id="piega-details" class="service-details">
+                        <p>Dalla piega liscia, mossa o riccia, fino alle acconciature per eventi speciali. Perfetto per un appuntamento importante o semplicemente per sentirti al meglio ogni giorno.</p>
+                        <p><strong>Costo:</strong> A partire da €25 (le acconciature complesse hanno un costo maggiore).</p>
+                    </div>
+                </div>
+
+                <div class="service-item" onclick="toggleDetails('trattamenti')">
+                    <h3>Trattamenti Specifici</h3>
+                    <p>€ 20-80</p>
+                    <div id="trattamenti-details" class="service-details">
+                        <p>Dai trattamenti ristrutturanti alla cheratina, alle maschere idratanti e rinvigorenti. Ogni trattamento è studiato per le esigenze specifiche del tuo capello, per renderlo sano, forte e lucente.</p>
+                        <p><strong>Costo:</strong> A partire da €20 (il costo varia in base al tipo di trattamento scelto).</p>
+                    </div>
+                </div>
+
+                 <div class="service-item" onclick="toggleDetails('taglio-uomo')">
+                    <h3>Taglio Uomo</h3>
+                    <p>€ 25-40</p>
+                    <div id="taglio-uomo-details" class="service-details">
+                        <p>Tagli classici e moderni per l'uomo che cura il proprio stile. Include lavaggio, taglio e styling professionale.</p>
+                        <p><strong>Costo:</strong> A partire da €25.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="content-section">
+            <h2>Contatti & Dove Trovarci</h2>
+            <p>Non esitare a contattarci per prenotare il tuo appuntamento o per qualsiasi informazione.</p>
+            <div class="contact-info">
+                <p><strong>Indirizzo:</strong> Via Roma, 123 - 00100 Roma RM</p>
+                <p><strong>P.IVA:</strong> 12345678901</p>
+                <p><strong>Cellulare:</strong> <a href="tel:+393331234567">+39 333 1234567</a></p>
+                <p><strong>Email:</strong> <a href="mailto:info@misssaigon.it">info@misssaigon.it</a></p>
+            </div>
+            <div class="map-placeholder">
+                <p>Mappa della nostra posizione:</p>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2969.9575971485697!2d12.483100075841009!3d41.89021027124239!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x132f6053278385a3%3A0x89d2877e8a3f2c52!2sColosseo!5e0!3m2!1sit!2sit!4v1701386638057!5m2!1sit!2sit" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 Miss Saigon. Tutti i diritti riservati.</p>
+    </footer>
+
+    <script>
+        function toggleDetails(id) {
+            const detailsElement = document.getElementById(id + '-details');
+            if (detailsElement.style.maxHeight) {
+                detailsElement.style.maxHeight = null;
+            } else {
+                detailsElement.style.maxHeight = detailsElement.scrollHeight + "px";
+            }
+        }
+    </script>
+</body>
+</html>
